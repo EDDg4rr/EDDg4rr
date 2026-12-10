@@ -16,8 +16,8 @@ Here are some ideas to get you started:
 -->
 <br><br>
 
-[![2fbed9b32368cd10dfcf93b3bfbab3df.png](https://i.postimg.cc/qBbXrd20/2fbed9b32368cd10dfcf93b3bfbab3df.png)](https://postimg.cc/YjFmNZXy)
-
+<img src="[![2fbed9b32368cd10dfcf93b3bfbab3df.png](https://i.postimg.cc/qBbXrd20/2fbed9b32368cd10dfcf93b3bfbab3df.png)](https://postimg.cc/YjFmNZXy)
+" alt="Description" width="300">
 
 <p align="center">𝗆𝗅𝗉 𝖼𝗁𝖺𝗇𝗀𝖾𝗌 𝗅𝗂𝗏𝖾𝗌</p>
 
