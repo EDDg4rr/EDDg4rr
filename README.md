@@ -19,6 +19,6 @@ Here are some ideas to get you started:
 [![2fbed9b32368cd10dfcf93b3bfbab3df.png](https://i.postimg.cc/qBbXrd20/2fbed9b32368cd10dfcf93b3bfbab3df.png)](https://postimg.cc/YjFmNZXy)
 
 
-<p align="center">***no.1 mlp stan***/p>
+<p align="center">no.1 mlp stan</p>
 
 
