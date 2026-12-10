@@ -27,5 +27,9 @@ Here are some ideas to get you started:
 
 <p align="center">𝖼𝗁𝖾𝖼𝗄 𝗆𝗒 𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾 𝖿𝗈𝗋 𝗆𝗈𝗋𝖾!</p>
 
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31c3l2eitjhfywc4xku7lvlqfpnm&cover_image=false&theme=default&show_offline=false&background_color=ff00a2&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
+  </a>
+</p>
 
