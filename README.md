@@ -19,6 +19,9 @@ Here are some ideas to get you started:
 [![2fbed9b32368cd10dfcf93b3bfbab3df.png](https://i.postimg.cc/qBbXrd20/2fbed9b32368cd10dfcf93b3bfbab3df.png)](https://postimg.cc/YjFmNZXy)
 
 
-<p align="center">no.1 mlp stan</p>
+<p align="center">𝗆𝗅𝗉 𝖼𝗁𝖺𝗇𝗀𝖾𝗌 𝗅𝗂𝗏𝖾𝗌</p>
+<p align="center">𝗂𝗇𝗍 𝖿𝗋𝖾𝖾𝗅𝗒 𝗎𝗇𝗅𝖾𝗌𝗌 𝖺𝖻𝗈𝗏𝖾 <ins>20</ins> 𝗈𝗋 𝗎𝗇𝖽𝖾𝗋 <ins>14</ins></p>
+<p align="center">This text is centered.</p>
+<p align="center">This text is centered.</p>
 
 
