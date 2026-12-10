@@ -23,5 +23,6 @@ Here are some ideas to get you started:
 <p align="center">𝗂𝗇𝗍 𝖿𝗋𝖾𝖾𝗅𝗒 𝗎𝗇𝗅𝖾𝗌𝗌 𝖺𝖻𝗈𝗏𝖾 <ins>20</ins> 𝗈𝗋 𝗎𝗇𝖽𝖾𝗋 <ins>14</ins></p>
 <p align="center">𝗆𝗈𝗌𝗍𝗅𝗒 𝗈𝖿𝖿𝗍𝖺𝖻/𝗌𝖾𝗆𝗂 𝖺𝖿𝗄, 𝖽𝗈𝗇'𝗍 𝗆𝗂𝗌𝗍𝖺𝗄𝖾𝗇 𝖺𝗌 𝗀𝗁𝗈𝗌𝗍𝗂𝗇𝗀</p>
 <p align="center">𝖼𝗁𝖾𝖼𝗄 𝗆𝗒 𝗌𝗍𝗋𝖺𝗐𝗉𝖺𝗀𝖾 𝖿𝗈𝗋 𝗆𝗈𝗋𝖾!</p>
+[![Spotify](https://kittinanx.com)](https://open.spotify.com/track/3dsLNy7ssYWEdyYardjn81?si=507378cf1dca4651)
 
 
