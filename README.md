@@ -27,7 +27,6 @@ Here are some ideas to get you started:
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31c3l2eitjhfywc4xku7lvlqfpnm&cover_image=false&theme=default&show_offline=false&background_color=ff00a2&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31c3l2eitjhfywc4xku7lvlqfpnm&cover_image=false&theme=default&show_offline=false&background_color=ff00ea&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
   </a>
 </p>
-
